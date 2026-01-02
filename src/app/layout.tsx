@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Putra Mahardika" }],
   openGraph: {
     title: "Putra Mahardika - Full Stack Developer",
-    description: "Portfolio of Muhammad Ramazan, a passionate full-stack developer specializing in modern web technologies.",
+    description: "Portfolio of Putra mahardika, a passionate full-stack developer specializing in modern web technologies.",
     type: "website",
   },
 };
