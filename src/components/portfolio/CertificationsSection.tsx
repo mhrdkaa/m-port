@@ -13,7 +13,7 @@ type Certificate = {
   issued: string;
   skills: string[];
   color: string;
-  certificatePreview: string;
+  certificatePreview: string[];
   providerIconSize: number;
   platformIconSize: number;
 };
@@ -26,7 +26,17 @@ const certifications: Certificate[] = [
     issued: "November 2024",
     skills: ["IoT", "PostgreSQL", "Product Development", "Web Development", "Python"],
     color: "from-blue-500 to-blue-600",
-    certificatePreview: "/certificates/iot.jpg",
+    certificatePreview: ["/certificates/iot.jpg", "/certificates/uta.jpg",],
+    providerIconSize: 64,
+    platformIconSize: 88
+  }, {
+    title: "PROGRAM KREATIVITAS MAHASISWA KARSA CIPTA",
+    provider: "Direktorat Jenderal Pembelajaran dan Kemahasiswaan",
+    platform: "Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek) Republik Indonesia",
+    issued: "Desember 2024",
+    skills: ["IoT", "PostgreSQL", "Product Development", "Web Development", "Python"],
+    color: "from-blue-500 to-blue-600",
+    certificatePreview: ["/certificates/PKM.jpg"],
     providerIconSize: 64,
     platformIconSize: 88
   }
@@ -257,19 +267,31 @@ export default function CertificationsSection() {
               </div>
 
               {/* Certificate Image */}
-              <div className="p-6 flex justify-center bg-gradient-to-br from-gray-50/50 to-white/50 dark:from-gray-800/50 dark:to-gray-900/50">
-                <div className="relative max-w-full max-h-[60vh] overflow-hidden  shadow-lg border border-gray-200/50 dark:border-gray-700/50">
-                  <Image
-                    src={selectedCertificate.certificatePreview || ""}
-                    alt={selectedCertificate.title}
-                    width={800}
-                    height={600}
-                    className="w-full h-auto"
-                    style={{ objectFit: 'contain' }}
-                  />
-                </div>
+              <div className="p-6 flex gap-6 bg-gradient-to-br from-gray-50/50 to-white/50 dark:from-gray-800/50 dark:to-gray-900/50 max-h-[60vh] overflow-x-auto snap-x snap-mandatory whitespace-nowrap">
+                {selectedCertificate.certificatePreview.map((item, index) => {
+                  const isVideo = item.endsWith(".mp4") || item.endsWith(".mov");
+                  return (
+                    <div
+                      key={index}
+                      className="relative shrink-0 w-full max-w-[90%] max-h-[50vh] rounded-xl snap-center overflow-hidden border border-gray-200/50 dark:border-gray-700/50"
+                    >
+                      {isVideo ? (
+                        <video controls className="w-full h-full object-contain">
+                          <source src={item} />
+                        </video>
+                      ) : (
+                        <Image
+                          src={item}
+                          alt={`${selectedCertificate.title} - ${index + 1}`}
+                          width={800}
+                          height={600}
+                          className="w-full h-auto object-contain"
+                        />
+                      )}
+                    </div>
+                  );
+                })}
               </div>
-
               {/* Modal Footer */}
               <div className="flex items-center justify-between p-6 border-t border-gray-200/50 dark:border-gray-700/50 backdrop-blur-sm">
                 <div className="flex gap-3">
@@ -285,7 +307,7 @@ export default function CertificationsSection() {
                   <motion.a
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
-                    href={selectedCertificate.certificatePreview || ""}
+                    // href={`${selectedCertificate.title} - ${index + 1}`}
                     download={`${selectedCertificate.title}.png`}
                     className="px-4 py-2 bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white rounded-xl transition-all duration-300 flex items-center gap-2 shadow-lg hover:shadow-xl border border-blue-500/50"
                   >

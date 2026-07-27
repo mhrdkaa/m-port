@@ -4,25 +4,51 @@ import { Icon } from "@iconify/react";
 import { motion } from "framer-motion";
 import SectionHeader from "./SectionHeader";
 
-const experience = [
-  {
-    role: "Bug Hunter",
-    company: "Bugcrowd",
-    period: "January 2024 — Present",
-    type: "Freelance",
-    companyIcon: "",
-    companyColor: "from-green-500 to-green-600",
-    description: "Secara aktif berkontribusi sebagai peneliti keamanan di Bugcrowd, meraih 25 poin dari berbagai perusahaan dengan mengidentifikasi, menganalisis, dan melaporkan berbagai jenis kerentanan secara bertanggung jawab. Pekerjaan saya telah membantu meningkatkan keamanan produk dan memperkuat ketahanan beberapa platform secara keseluruhan.",
-    achievements: [
-      "Meraih status Top-Rated dengan skor keberhasilan pekerjaan 91%",
-      "Melaporkan 6 kerentanan pada perusahaan",
-      "Secara konsisten dipuji atas keterampilan, kemampuan belajar cepat, dan komunikasi yang kuat",
-      "Mendapatkan undangan program private berkat keandalan dan keahlian"
-    ],
-    technologies: ["Postman", "Python", "Node.js", "Burpsuite", "Graphql"]
-  }
+const experience = [{
+  role: "Web Developer",
+  company: "StevSoft Web Design",
+  period: "November 2025 — Desember 2025",
+  type: "Freelance",
+  companyIcon: "mdi:bug",
+  companyColor: "from-green-500 to-green-600",
+  description: "Fokus pada pengembangan dan pemeliharaan sistem yang telah berjalan. Terlibat aktif dalam pengelolaan dua sistem berbeda berbasis PHP, mencakup analisis kebutuhan, pengembangan fitur, serta perbaikan dan optimalisasi fungsionalitas",
+  achievements: [
+    "Mengembangkan fitur Purchase Order (PO) dan Delivery Order (DO) parsial, yang mendukung proses bisnis agar lebih fleksibel, terstruktur, dan sesuai dengan alur operasional perusahaan"
+  ],
+  technologies: ["PHP", "MySQL"]
+},
+{
+  role: "Bug Hunter",
+  company: "Bugcrowd",
+  period: "September 2024 — Present",
+  type: "Freelance",
+  companyIcon: "mdi:bug",
+  companyColor: "from-green-500 to-green-600",
+  description: "Secara aktif berkontribusi sebagai peneliti keamanan di Bugcrowd, meraih 25 poin dari berbagai perusahaan dengan mengidentifikasi, menganalisis, dan melaporkan berbagai jenis kerentanan secara bertanggung jawab. Pekerjaan saya telah membantu meningkatkan keamanan produk dan memperkuat ketahanan beberapa platform secara keseluruhan.",
+  achievements: [
+    "Meraih status Top-Rated dengan skor keberhasilan pekerjaan 91%",
+    "Melaporkan 6 kerentanan pada perusahaan",
+    "Secara konsisten dipuji atas keterampilan, kemampuan belajar cepat, dan komunikasi yang kuat",
+    "Mendapatkan undangan program private berkat keandalan dan keahlian"
+  ],
+  technologies: ["Postman", "Python", "Node.js", "Burpsuite", "Graphql"]
+},
+{
+  role: "Bug Hunter",
+  company: "YesWeHack",
+  period: "September 2024 — Present",
+  type: "Freelance",
+  companyIcon: "mdi:bug",
+  companyColor: "from-green-500 to-green-600",
+  description: "Secara aktif berkontribusi sebagai peneliti keamanan di YesWeHack, meraih 184 poin dari berbagai perusahaan private dengan mengidentifikasi, menganalisis, dan melaporkan berbagai jenis kerentanan secara bertanggung jawab. Pekerjaan saya telah membantu meningkatkan keamanan produk dan memperkuat ketahanan beberapa platform secara keseluruhan.",
+  achievements: [
+    "Melaporkan 21 kerentanan pada perusahaan",
+    "Secara konsisten dipuji atas keterampilan, kemampuan belajar cepat, dan komunikasi yang kuat",
+    "Mendapatkan undangan program private dan bounty pada 3 laporan kerentanan berkat keandalan dan keahlian"
+  ],
+  technologies: ["Postman", "Python", "Node.js", "Burpsuite", "Graphql"]
+}
 ];
-
 export default function ExperienceSection() {
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -258,7 +284,7 @@ export default function ExperienceSection() {
               whileHover={{ scale: 1.05, y: -5 }}
               className="group p-6 md:p-8 rounded-xl md:rounded-2xl bg-gradient-to-br from-green-50/50 to-green-100/30 dark:from-green-950/20 dark:to-green-900/10 border border-green-200/30 dark:border-green-800/20 hover:border-green-300/50 dark:hover:border-green-600/30 transition-all duration-500"
             >
-              <div className="text-4xl md:text-5xl font-bold text-green-600 dark:text-green-400 mb-2 md:mb-3 group-hover:scale-110 transition-transform duration-300">5</div>
+              <div className="text-4xl md:text-5xl font-bold text-green-600 dark:text-green-400 mb-2 md:mb-3 group-hover:scale-110 transition-transform duration-300">8</div>
               <div className="text-gray-600 dark:text-gray-400 font-medium text-base md:text-lg">HOF on Company</div>
             </motion.div>
 
