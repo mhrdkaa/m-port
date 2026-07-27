@@ -42,7 +42,7 @@ const experience = [{
   companyColor: "from-green-500 to-green-600",
   description: "Secara aktif berkontribusi sebagai peneliti keamanan di YesWeHack, meraih 184 poin dari berbagai perusahaan private dengan mengidentifikasi, menganalisis, dan melaporkan berbagai jenis kerentanan secara bertanggung jawab. Pekerjaan saya telah membantu meningkatkan keamanan produk dan memperkuat ketahanan beberapa platform secara keseluruhan.",
   achievements: [
-    "Melaporkan 21 kerentanan pada perusahaan",
+    "Melaporkan 21 kerentanan pada perusahaan, dan menduduki peringkat #1490 global",
     "Secara konsisten dipuji atas keterampilan, kemampuan belajar cepat, dan komunikasi yang kuat",
     "Mendapatkan undangan program private dan bounty pada 3 laporan kerentanan berkat keandalan dan keahlian"
   ],
