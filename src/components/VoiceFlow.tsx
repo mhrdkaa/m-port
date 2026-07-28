@@ -9,15 +9,16 @@ export default function Voiceflow() {
             type="module"
             strategy="afterInteractive"
             onLoad={() => {
-                console.log("Voiceflow script loaded");
-                console.log(window.voiceflow);
+                console.log("Loading Voiceflow...");
 
                 window.voiceflow?.chat.load({
                     verify: {
-                        projectID: process.env.NEXT_PUBLIC_VOICEFLOW_PROJECT_ID,
+                        projectID: process.env.NEXT_PUBLIC_VOICEFLOW_PROJECT_ID!,
                     },
                     url: "https://general-runtime.voiceflow.com",
                 });
+
+                console.log("Loaded!");
             }}
         />
     );
