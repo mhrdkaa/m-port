@@ -6,19 +6,17 @@ export default function Voiceflow() {
     return (
         <Script
             src="https://cdn.voiceflow.com/widget-next/bundle.mjs"
-            type="module"
             strategy="afterInteractive"
             onLoad={() => {
-                console.log("Loading Voiceflow...");
-
                 window.voiceflow?.chat.load({
                     verify: {
                         projectID: process.env.NEXT_PUBLIC_VOICEFLOW_PROJECT_ID!,
                     },
                     url: "https://general-runtime.voiceflow.com",
+                    voice: {
+                        url: "https://runtime-api.voiceflow.com",
+                    },
                 });
-
-                console.log("Loaded!");
             }}
         />
     );
