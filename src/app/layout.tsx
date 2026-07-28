@@ -2,7 +2,7 @@ import { PostHogProvider } from "@/components/PostHogProvider";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import type { Metadata } from "next";
 import { Space_Grotesk } from "next/font/google";
-import Voiceflow from "@/components/Voiceflow";
+import Voiceflow from "@/components/VoiceFlow";
 import "./globals.css";
 
 const inter = Space_Grotesk({ subsets: ["latin"], weight: ["500", "600", "700"] });
