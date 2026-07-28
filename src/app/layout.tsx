@@ -9,7 +9,7 @@ const inter = Space_Grotesk({ subsets: ["latin"], weight: ["500", "600", "700"] 
 
 declare global {
   interface Window {
-    voiceflow: any;
+    voiceflow?: unknown;
   }
 }
 

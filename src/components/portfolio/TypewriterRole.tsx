@@ -12,7 +12,7 @@ export default function TypewriterRole() {
     "Full Stack Developer",
     "Software Engineer",
     "IoT Engineer",
-    "Bughunter"
+    "Bughunter",
   ];
 
   // Typewriter effect
