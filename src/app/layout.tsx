@@ -9,8 +9,19 @@ const inter = Space_Grotesk({ subsets: ["latin"], weight: ["500", "600", "700"] 
 
 declare global {
   interface Window {
-    voiceflow?: unknown;
+    voiceflow?: Voiceflow;
   }
+}
+
+interface Voiceflow {
+  chat: {
+    load(config: {
+      verify: {
+        projectID?: string;
+      };
+      url: string;
+    }): void;
+  };
 }
 
 export const metadata: Metadata = {
@@ -38,9 +49,11 @@ export default function RootLayout({
           src="https://cdn.voiceflow.com/widget-next/bundle.mjs"
           strategy="lazyOnload"
           onLoad={() => {
-            window.voiceflow.chat.load({
-              verify: { projectID: process.env.NEXT_PUBLIC_VOICEFLOW_PROJECT_ID },
-              url: 'https://general-runtime.voiceflow.com',
+            window.voiceflow?.chat.load({
+              verify: {
+                projectID: process.env.NEXT_PUBLIC_VOICEFLOW_PROJECT_ID,
+              },
+              url: "https://general-runtime.voiceflow.com",
             });
           }}
         />
