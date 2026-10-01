@@ -10,6 +10,7 @@ import {
   OverviewSection,
   ProjectsSection,
   TechStackSection,
+  WriteupSection,
 } from "@/components/portfolio";
 
 export default function Portfolio() {
@@ -36,6 +37,9 @@ export default function Portfolio() {
 
         {/* Projects Section */}
         <ProjectsSection />
+
+        {/* Bug Bounty Writeups Section */}
+        <WriteupSection />
 
         {/* Certifications Section */}
         <CertificationsSection />

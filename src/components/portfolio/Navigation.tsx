@@ -13,7 +13,7 @@ export default function Navigation() {
         <div className="flex justify-between items-center gap-10">
           <div className="flex items-center space-x-8">
             <div className="hidden md:flex items-center space-x-8">
-              {["Overview", "Stack", "Experience", "Projects", "Certifications"].map((item, index) => (
+              {["Overview", "Stack", "Experience", "Projects", "Writeups", "Certifications"].map((item, index) => (
                 <motion.a
                   key={item}
                   href={`#${item.toLowerCase()}`}
